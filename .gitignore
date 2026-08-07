@@ -13,3 +13,14 @@ node_modules/
 *.tfstate*
 .idea/
 .vscode/
+
+# Nested service repos (each has its own git remote under MiniSoria)
+/database/
+/shared/
+/api/
+/ingestion/
+/worker/
+/agent/
+/web/
+/infrastructure/
+/docs/
