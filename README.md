@@ -49,9 +49,9 @@ Backend services are **Go**. Frontend is **React + TypeScript**. Local stack req
 
 ## Status
 
-**Phase 0 complete:** multi-repo layout, architecture proposal, schema, API contracts, queue design, agent tools, milestones.
+**Phase 0–1 complete:** multi-repo layout, architecture docs, schema/migrations (validated on pgvector PG16), company seed + authority ranks.
 
-**Next:** Phase 1 — database migrations + seed skeleton (in progress in `database/`).
+**Next:** Phase 2 — shared Go domain module + company/fact APIs.
 
 See [`docs/architecture/milestones.md`](./docs/architecture/milestones.md).
 
