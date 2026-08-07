@@ -84,17 +84,19 @@ flowchart TB
   API -->|SSE events| Web
 ```
 
-| Path | Purpose |
-|------|---------|
-| [`database/`](./database) | Schema, migrations, seeds (PostgreSQL + pgvector) |
-| [`shared/`](./shared) | Go domain types, queue/storage/LLM interfaces, metrics |
-| [`api/`](./api) | Research Terminal REST API + SSE |
-| [`ingestion/`](./ingestion) | Source registration, retrieval, object storage, job enqueue |
-| [`worker/`](./worker) | Document processing, extraction, entity resolution, reconciliation |
-| [`agent/`](./agent) | Tool-calling research agent + memo generation |
-| [`web/`](./web) | React research terminal (Vite, Tailwind) |
-| [`infrastructure/`](./infrastructure) | Docker Compose, LocalStack, MinIO, Terraform |
-| [`docs/`](./docs) | Architecture, OpenAPI, demo guide |
+| Path | GitHub | Purpose |
+|------|--------|---------|
+| [`database/`](./database) | [minisoria-database](https://github.com/MiniSoria/minisoria-database) | Schema, migrations, seeds (PostgreSQL + pgvector) |
+| [`shared/`](./shared) | [minisoria-shared](https://github.com/MiniSoria/minisoria-shared) | Go domain types, queue/storage/LLM interfaces, metrics |
+| [`api/`](./api) | [minisoria-api](https://github.com/MiniSoria/minisoria-api) | Research Terminal REST API + SSE |
+| [`ingestion/`](./ingestion) | [minisoria-ingestion](https://github.com/MiniSoria/minisoria-ingestion) | Source registration, retrieval, object storage, job enqueue |
+| [`worker/`](./worker) | [minisoria-worker](https://github.com/MiniSoria/minisoria-worker) | Document processing, extraction, entity resolution, reconciliation |
+| [`agent/`](./agent) | [minisoria-agent](https://github.com/MiniSoria/minisoria-agent) | Tool-calling research agent + memo generation |
+| [`web/`](./web) | [minisoria-web](https://github.com/MiniSoria/minisoria-web) | React research terminal (Vite, Tailwind) |
+| [`infrastructure/`](./infrastructure) | [minisoria-infrastructure](https://github.com/MiniSoria/minisoria-infrastructure) | Docker Compose, LocalStack, MinIO, Terraform |
+| [`docs/`](./docs) | [minisoria-docs](https://github.com/MiniSoria/minisoria-docs) | Architecture, OpenAPI, demo guide |
+
+Org: [github.com/MiniSoria](https://github.com/MiniSoria)
 
 Backend services are **Go**. Frontend is **React + TypeScript**.
 
